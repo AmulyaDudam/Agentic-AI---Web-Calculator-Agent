@@ -1,4 +1,4 @@
-# Agentic-AI---Web-Calculator-Agent
+# Web-Calculator-Agent AI
 
 ## About the Project
 
